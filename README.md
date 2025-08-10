@@ -116,4 +116,4 @@ python manage.py test core.tests
 
 ---
 
-© 2025 Credit Approval System Backend
+
